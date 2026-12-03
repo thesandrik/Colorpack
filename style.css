@@ -190,3 +190,92 @@ nav a,
   border-radius: 50%;
   background: #ffffff;
 }
+
+main {
+  background-image: url(images/Rectangle291943.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 500vh;
+}
+.services-intro {
+  position: relative;
+  background-color: #052136;
+  /* Replace with your dark blue circle-pattern background image */
+  background-image:
+    linear-gradient(rgba(4, 28, 46, 0.82), rgba(4, 28, 46, 0.88)),
+    url("images/services-bg.png");
+  background-size: cover;
+  background-position: center;
+  padding: 56px 80px 96px;
+  color: #ffffff;
+}
+
+.services-intro .container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.client-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+  margin-bottom: 84px;
+}
+
+.client-logos img {
+  height: 52px;
+  width: auto;
+  object-fit: contain;
+  /* Keeps monochrome white logos uniform if your SVGs/PNGs have dark fills */
+  filter: brightness(0) invert(1);
+}
+
+.services-copy {
+  max-width: 1020px;
+}
+
+.services-copy h2 {
+  font-size: clamp(1.85rem, 3.2vw, 2.65rem);
+  font-weight: 700;
+  color: #f4f2ec;
+  letter-spacing: -0.01em;
+  margin-bottom: 18px;
+}
+
+.accent-bar {
+  display: block;
+  width: 240px;
+  height: 5px;
+  background-color: #19b5e5;
+  margin-bottom: 24px;
+}
+
+.services-copy p {
+  font-size: clamp(1rem, 1.35vw, 1.2rem);
+  font-weight: 300;
+  line-height: 1.65;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+@media (max-width: 768px) {
+  .services-intro {
+    padding: 40px 24px 64px;
+  }
+
+  .client-logos {
+    justify-content: center;
+    gap: 28px;
+    margin-bottom: 56px;
+  }
+
+  .client-logos img {
+    height: 40px;
+  }
+
+  .accent-bar {
+    width: 160px;
+  }
+}
